@@ -1,0 +1,187 @@
+.academic-page {
+  --academic-year-width: 6.25rem;
+  line-height: var(--site-type-leading);
+}
+
+.academic-page h2,
+.academic-page h3,
+.academic-publication[id] {
+  scroll-margin-top: 5rem;
+}
+
+.academic-section {
+  margin-top: 1.75rem;
+}
+
+.academic-section > h2 {
+  margin: 0 0 .85rem;
+  font-size: var(--site-type-section);
+  font-weight: var(--site-type-medium);
+}
+
+.academic-section > h3 {
+  margin: 1.1rem 0 .35rem;
+  font-size: var(--site-type-subheading);
+  font-weight: var(--site-type-semibold);
+}
+
+.academic-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.academic-list > li {
+  padding: .15rem 0;
+}
+
+.academic-year-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.academic-year-list > li,
+.academic-publication-year {
+  display: grid;
+  grid-template-columns: var(--academic-year-width) minmax(0, 1fr);
+  align-items: baseline;
+  padding: .75rem 0;
+}
+
+.academic-year,
+.academic-publication-year h2 {
+  font-size: var(--site-type-detail);
+  font-weight: var(--site-type-semibold);
+  font-variant-numeric: tabular-nums;
+}
+
+.academic-detail,
+.academic-publication .author,
+.academic-publication .periodical {
+  font-size: var(--site-type-detail);
+}
+
+.academic-profile-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 1rem;
+  row-gap: .4rem;
+}
+
+.academic-profile-header .post-title {
+  margin: 0;
+}
+
+.academic-profile-links {
+  display: flex;
+  gap: .25rem;
+  align-items: center;
+}
+
+.academic-profile-links a {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  color: var(--global-text-color);
+}
+
+.academic-profile-links a:hover,
+.academic-profile-links a:focus-visible {
+  color: var(--global-theme-color);
+}
+
+.academic-publications {
+  margin-top: 0;
+}
+
+.academic-publication-year h2 {
+  margin: 0;
+  line-height: var(--site-type-leading);
+}
+
+.academic-publication-year ol.bibliography {
+  margin: 0;
+}
+
+.academic-publication-year ol.bibliography li {
+  margin-bottom: 0;
+}
+
+.academic-publication-year ol.bibliography li + li {
+  margin-top: 1rem;
+}
+
+.academic-publication {
+  overflow-wrap: anywhere;
+}
+
+.academic-publication-title {
+  font-weight: var(--site-type-semibold);
+  line-height: var(--site-type-leading);
+}
+
+.academic-publication .author,
+.academic-publication .periodical:not(:empty) {
+  margin-top: .2rem;
+}
+
+@media (max-width: 575.98px) {
+  .academic-page {
+    --academic-year-width: 4.75rem;
+  }
+
+  .academic-publication-year {
+    grid-template-columns: 1fr;
+    gap: .5rem;
+  }
+}
+
+.academic-publication .links {
+  margin-top: .2rem;
+  font-size: var(--site-type-detail);
+}
+
+.academic-publication .links span {
+  margin: 0 .2rem;
+}
+
+.honors-groups {
+  scroll-margin-top: 5rem;
+}
+
+.honor-group {
+  display: grid;
+  grid-template-columns: var(--academic-year-width) minmax(0, 1fr);
+  align-items: baseline;
+  margin-bottom: .9rem;
+}
+
+.honor-group h2 {
+  margin: 0;
+  line-height: var(--site-type-leading);
+  font-size: var(--site-type-detail);
+  font-weight: var(--site-type-semibold);
+  font-variant-numeric: tabular-nums;
+}
+
+.honor-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.honor-group li {
+  margin-bottom: .35rem;
+  font-size: var(--site-type-body);
+  line-height: var(--site-type-leading);
+}
+
+.honor-group li:last-child {
+  margin-bottom: 0;
+}
+
+.honor-group .academic-detail {
+  font-size: var(--site-type-detail);
+}
