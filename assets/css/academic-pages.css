@@ -25,22 +25,6 @@
   font-weight: var(--site-type-semibold);
 }
 
-.academic-list {
-  margin: 0;
-  padding-left: 1.25rem;
-}
-
-.academic-list > li {
-  padding: .15rem 0;
-}
-
-.academic-year-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.academic-year-list > li,
 .academic-publication-year {
   display: grid;
   grid-template-columns: var(--academic-year-width) minmax(0, 1fr);
@@ -48,7 +32,6 @@
   padding: .75rem 0;
 }
 
-.academic-year,
 .academic-publication-year h2 {
   font-size: var(--site-type-detail);
   font-weight: var(--site-type-semibold);
@@ -147,18 +130,22 @@
   margin: 0 .2rem;
 }
 
-.honors-groups {
+.academic-record-header {
+  margin-bottom: 1.25rem;
+}
+
+.academic-record-list {
   scroll-margin-top: 5rem;
 }
 
-.honor-group {
+.academic-record-group {
   display: grid;
   grid-template-columns: var(--academic-year-width) minmax(0, 1fr);
   align-items: baseline;
   margin-bottom: .9rem;
 }
 
-.honor-group h2 {
+.academic-record-year {
   margin: 0;
   line-height: var(--site-type-leading);
   font-size: var(--site-type-detail);
@@ -166,22 +153,18 @@
   font-variant-numeric: tabular-nums;
 }
 
-.honor-group ul {
+.academic-record-group ul {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.honor-group li {
+.academic-record-group li {
   margin-bottom: .35rem;
   font-size: var(--site-type-body);
   line-height: var(--site-type-leading);
 }
 
-.honor-group li:last-child {
+.academic-record-group li:last-child {
   margin-bottom: 0;
-}
-
-.honor-group .academic-detail {
-  font-size: var(--site-type-detail);
 }

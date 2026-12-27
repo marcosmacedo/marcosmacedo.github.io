@@ -1,4 +1,5 @@
 :root {
+  scrollbar-gutter: stable;
   --site-type-family: Inter, Roboto, -apple-system, system-ui, "Segoe UI", sans-serif;
   --site-type-title: 2rem;
   --site-type-section: 1.5rem;
