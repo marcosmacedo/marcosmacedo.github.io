@@ -29,6 +29,26 @@ body {
   line-height: var(--site-type-heading-leading);
 }
 
+.page-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin: 0 0 1.5rem;
+}
+
+.page-heading .post-title {
+  margin: 0;
+}
+
+.site-section-title {
+  margin: 0 0 .65rem;
+  font-size: var(--site-type-section);
+  font-weight: var(--site-type-medium);
+  line-height: var(--site-type-heading-leading);
+  scroll-margin-top: 5rem;
+}
+
 .post .post-description {
   font-size: var(--site-type-detail);
   line-height: var(--site-type-leading);

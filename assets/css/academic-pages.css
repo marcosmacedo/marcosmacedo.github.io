@@ -13,47 +13,21 @@
   margin-top: 1.75rem;
 }
 
-.academic-section > h2 {
-  margin: 0 0 .85rem;
-  font-size: var(--site-type-section);
-  font-weight: var(--site-type-medium);
+.academic-page > .academic-section:first-child {
+  margin-top: 0;
 }
 
 .academic-section > h3 {
   margin: 1.1rem 0 .35rem;
   font-size: var(--site-type-subheading);
   font-weight: var(--site-type-semibold);
-}
-
-.academic-publication-year {
-  display: grid;
-  grid-template-columns: var(--academic-year-width) minmax(0, 1fr);
-  align-items: baseline;
-  padding: .75rem 0;
-}
-
-.academic-publication-year h2 {
-  font-size: var(--site-type-detail);
-  font-weight: var(--site-type-semibold);
-  font-variant-numeric: tabular-nums;
+  line-height: var(--site-type-heading-leading);
 }
 
 .academic-detail,
 .academic-publication .author,
 .academic-publication .periodical {
   font-size: var(--site-type-detail);
-}
-
-.academic-profile-header {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  column-gap: 1rem;
-  row-gap: .4rem;
-}
-
-.academic-profile-header .post-title {
-  margin: 0;
 }
 
 .academic-profile-links {
@@ -77,11 +51,6 @@
 
 .academic-publications {
   margin-top: 0;
-}
-
-.academic-publication-year h2 {
-  margin: 0;
-  line-height: var(--site-type-leading);
 }
 
 .academic-publication-year ol.bibliography {
@@ -110,17 +79,6 @@
   margin-top: .2rem;
 }
 
-@media (max-width: 575.98px) {
-  .academic-page {
-    --academic-year-width: 4.75rem;
-  }
-
-  .academic-publication-year {
-    grid-template-columns: 1fr;
-    gap: .5rem;
-  }
-}
-
 .academic-publication .links {
   margin-top: .2rem;
   font-size: var(--site-type-detail);
@@ -128,10 +86,6 @@
 
 .academic-publication .links span {
   margin: 0 .2rem;
-}
-
-.academic-record-header {
-  margin-bottom: 1.25rem;
 }
 
 .academic-record-list {
@@ -145,7 +99,7 @@
   margin-bottom: .9rem;
 }
 
-.academic-record-year {
+.academic-record-group > .academic-record-year {
   margin: 0;
   line-height: var(--site-type-leading);
   font-size: var(--site-type-detail);
@@ -167,4 +121,11 @@
 
 .academic-record-group li:last-child {
   margin-bottom: 0;
+}
+
+@media (max-width: 575.98px) {
+  .academic-record-group {
+    grid-template-columns: 1fr;
+    gap: .35rem;
+  }
 }
